@@ -1,0 +1,2 @@
+strictly positive, H 4.9403559280008026 boxes 1867 maximum depth 78
+strictly positive, H 4.940356 boxes 135 maximum depth 14

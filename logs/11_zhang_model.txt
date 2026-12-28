@@ -1,0 +1,8 @@
+Eq.33 d 1000000.0 K=0 stable required False min W 2.19722
+Eq.33 d 1000000.0 K=0 stable required True min W 2.19722
+Eq.33 d 100 K=0 stable required False min W 2.19723
+Eq.33 d 100 K=0 stable required True min W 2.19723
+Eq.33 d 2 K=0 stable required False min W 2.19767
+Eq.33 d 2 K=0 stable required True min W 2.19767
+full 3-species model 1000000.0 obj 2.1978 gamma2 1.883382338972342e-12 W 2.197754187047669 [ 2.49 -8.97 -5.71 -4.32 -7.11 -3.52 -8.14 -0.32]
+full 3-species model 1000000.0 obj 2.1975 gamma2 -7.707708091279387e-08 W 2.1975311175686354 [ 3.54 -8.94 -5.05 -2.61 -8.68 -4.04 -6.15  0.92]

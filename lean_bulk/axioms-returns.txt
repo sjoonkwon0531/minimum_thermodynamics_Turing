@@ -1,0 +1,4 @@
+'Returns.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Returns.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Returns.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Returns.gate' depends on axioms: [propext, Classical.choice, Quot.sound]

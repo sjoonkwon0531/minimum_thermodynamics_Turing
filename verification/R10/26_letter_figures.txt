@@ -1,0 +1,2 @@
+Fig. 2a onset, fold, refined fold 2.5907180228232547 2.381549739465916 2.3815675750766374
+Fig. 2b in window 2879 of 2901 Fig. 2c in window 23858 of 25160

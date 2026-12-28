@@ -1,0 +1,4 @@
+Squint Lefty1 parallel {'triangle': 2, 'parallel': 2}
+Squint Lefty2 saturated {'saturated': 3, 'triangle': 1}
+Cyclops Lefty1 saturated {'saturated': 4}
+Cyclops Lefty2 saturated {'saturated': 4}

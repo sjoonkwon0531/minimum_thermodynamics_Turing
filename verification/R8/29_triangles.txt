@@ -1,0 +1,2 @@
+draws 30000 Gamma below cutoff 3399 with singular and indefinite Hessians and residual tests
+double roots 773 minimum S-1-2chi 0.5139810766780085

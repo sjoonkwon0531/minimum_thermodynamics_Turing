@@ -1,0 +1,3 @@
+'Large.halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Large.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Large.whole' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,28 @@
+===== [157] Test the contrast bound in the closed (mass-conserving) model with stoichiometry m
+2 1 2785 min gap 0.1403026005106116 viol 0 min Fc 2.3816593645894004 F0 2.1972245773362196 earlier bound slack min 0.6826584087833405
+3 1 7055 min gap 0.06033566677276503 viol 0 min Fc 1.7643285486662768 F0 1.3862943611198906 earlier bound slack min 0.28283413042610883
+4 2 2580 min gap 0.06016176779318849 viol 0 min Fc 2.521107948163025 F0 2.1972245773362196 earlier bound slack min 0.5785816889594049
+3 2 720 min gap 0.09299790646489692 viol 0 min Fc 3.553892345664652 F0 3.2188758248682006 earlier bound slack min 0.9973411867863629
+5 1 12685 min gap 0.09822899904416893 viol 0 min Fc 0.9943354219061296 F0 0.8109302162163288 earlier bound slack min 0.1246221422139957
+2.3 earlier 0.8177540779702877 new 0.3757989501259191 0.7903173842041307
+3.0 earlier 0.9051482536448664 new 0.8185510190826136 2.3048208023033334
+5.0 earlier 0.9866142981514303 new 0.983876174664222 4.812509861298784
+
+===== [159] Redraw figure 2 of the Letter with a contrast panel
+1995 922 2.5907177917086246 2.3830386674672477 43635 42591 min excess 0.002112091669870253 beyond front 0
+layout check: 7.01 in wide (target 7.0 in); found {'overlaps': [('Below the bound', 'bottom spine of axes 1')], 'cut': [0, 1, 2], 'on_data': [('legend of axes 2', 'Patterns')]}
+saved in (work folder)/.cache: whole.png crop_0.png crop_1.png crop_2.png
+
+===== [161] Adjust the legend of the contrast panel and save
+layout check: 7.01 in wide (target 7.0 in); found {'overlaps': [('Below the bound', 'bottom spine of axes 1')], 'cut': [0, 1, 2]}
+saved in (work folder)/.cache: whole.png crop_0.png crop_1.png crop_2.png
+
+===== [163] Reproduce the referee's counterexample and test the sharpened closed-system bound
+counterexample p0 16.239957063261457 z 0.8601615285268638 3.270970772515843 Fc 1.3357218966831275 claimed bound n=2 2.360539341283469 sign changes 1 potential one-signed True
+2 1 826 violations 0 max lhs/rhs 0.9646450351586849 max L_B/L 0.629383397493186 violations if L_B counted twice (control) 21
+3 1 2395 violations 0 max lhs/rhs 0.9736079959837995 max L_B/L 1.3671807591627256 violations if L_B counted twice (control) 27
+4 2 910 violations 0 max lhs/rhs 0.9735722238476835 max L_B/L 1.3711786163460253 violations if L_B counted twice (control) 14
+3 2 186 violations 0 max lhs/rhs 0.9637402702161552 max L_B/L 0.6313253783607353 violations if L_B counted twice (control) 12
+5 1 4280 violations 0 max lhs/rhs 0.9727034519055278 max L_B/L 2.43059724850344 violations if L_B counted twice (control) 34
+front minus bound, n=2 m=1: [(0.74, np.float64(0.001)), (1, np.float64(0.0031)), (2, np.float64(0.0347)), (4, np.float64(0.1906))]
+

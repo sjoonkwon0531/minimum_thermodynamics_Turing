@@ -1,0 +1,3 @@
+5 symbolic identities passed
+Equality, two singular alignments, concentration law, band edge and S2 growth tests passed
+{'interval': 1792, 'continuum': 219}

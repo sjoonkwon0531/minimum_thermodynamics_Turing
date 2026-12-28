@@ -1,0 +1,2 @@
+positive control retained for projection, G-P/2 > 0 at upper cap
+wider domain, units 1e-15, changed splitting, boxes 365267 projected leaves 45311

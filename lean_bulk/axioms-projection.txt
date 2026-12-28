@@ -1,0 +1,5 @@
+'Projection.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.construct' depends on axioms: [propext, Classical.choice, Quot.sound]

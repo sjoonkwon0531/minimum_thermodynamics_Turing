@@ -1,0 +1,25 @@
+import Edge
+#print axioms Edge.localize
+#print axioms Edge.highGain
+#print axioms Edge.edgeRatio
+#print axioms Edge.cycleCost
+#print axioms Edge.budget
+#print axioms Edge.projectionP
+#print axioms Edge.projectionN
+#print axioms Edge.crossGain
+#print axioms Edge.dominance
+#print axioms Edge.triangle
+#print axioms Edge.numIdentity
+#print axioms Edge.leadingSlack
+#print axioms Edge.leak
+#print axioms Edge.triangleChoice
+#print axioms Edge.ratioSlack
+#print axioms Edge.costIdentity
+#print axioms Edge.logBox
+#print axioms Edge.replace
+#print axioms Edge.returnCost
+#print axioms Edge.splitReturn
+#print axioms Edge.noSplit
+#print axioms Edge.smallerOrder
+#print axioms Edge.endpointOrder
+#print axioms Edge.capTriangle

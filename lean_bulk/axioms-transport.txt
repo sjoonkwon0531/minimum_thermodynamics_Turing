@@ -1,0 +1,5 @@
+'Interior.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.uniqueRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.gainSlack' depends on axioms: [propext, Classical.choice, Quot.sound]

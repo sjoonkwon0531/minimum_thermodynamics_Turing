@@ -1,0 +1,7 @@
+'EnvelopeReal.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnvelopeReal.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnvelopeReal.slopeExit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnvelopeReal.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnvelopeReal.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnvelopeReal.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnvelopeReal.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

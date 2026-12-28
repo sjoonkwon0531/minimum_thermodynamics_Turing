@@ -1,0 +1,8 @@
+'Rigidity.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigidity.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigidity.leakage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigidity.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigidity.concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigidity.exactOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigidity.allTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigidity.legs' depends on axioms: [propext, Classical.choice, Quot.sound]

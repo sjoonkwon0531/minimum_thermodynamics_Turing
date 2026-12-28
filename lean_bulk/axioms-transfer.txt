@@ -1,0 +1,5 @@
+'Transfer.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.signedOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.rawTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]

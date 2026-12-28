@@ -1,0 +1,106 @@
+name = "Bulk"
+defaultTargets = ["Bulk", "Edge", "Limits", "Sparse", "Restore", "Projection", "Isolate", "Algebraic", "Exact", "Local", "Transport", "Returns", "ReturnCone", "Rigidity", "Transfer", "InteriorShape", "Leakage", "EnvelopeReal", "Witness98", "Price", "OuterSound", "LargeSound", "Tree"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "Bulk"
+
+[[lean_lib]]
+name = "Edge"
+
+[[lean_lib]]
+name = "Limits"
+
+[[lean_lib]]
+name = "Sparse"
+
+[[lean_lib]]
+name = "Restore"
+
+[[lean_lib]]
+name = "Projection"
+
+[[lean_lib]]
+name = "Isolate"
+
+[[lean_lib]]
+name = "Algebraic"
+
+[[lean_lib]]
+name = "Exact"
+
+[[lean_lib]]
+name = "Local"
+
+[[lean_lib]]
+name = "Transport"
+
+[[lean_lib]]
+name = "Returns"
+
+[[lean_lib]]
+name = "ReturnCone"
+
+[[lean_lib]]
+name = "Rigidity"
+
+[[lean_lib]]
+name = "Transfer"
+
+[[lean_lib]]
+name = "InteriorShape"
+
+[[lean_lib]]
+name = "OuterNat"
+
+[[lean_lib]]
+name = "Large"
+
+[[lean_lib]]
+name = "Tensor"
+
+[[lean_lib]]
+name = "Leakage"
+
+[[lean_lib]]
+name = "EnvelopeReal"
+
+[[lean_lib]]
+name = "Witness98"
+
+[[lean_lib]]
+name = "Price"
+
+[[lean_lib]]
+name = "OuterSound"
+
+[[lean_lib]]
+name = "LargeSound"
+
+[[lean_lib]]
+name = "TensorSound"
+
+[[lean_lib]]
+name = "Tree"
+
+[[lean_lib]]
+name = "OuterRun"
+
+[[lean_lib]]
+name = "OuterReal"
+
+[[lean_lib]]
+name = "LargeRun"
+
+[[lean_lib]]
+name = "LargeReal"
+
+[[lean_lib]]
+name = "TensorRun"
+
+[[lean_lib]]
+name = "Exterior"

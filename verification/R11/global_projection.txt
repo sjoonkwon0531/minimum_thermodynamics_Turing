@@ -1,0 +1,1 @@
+covered H <= 4940356000000 units 1e-12; unrestricted transport; boxes 291293 leaves 145647 projected 31044 directly excluded 114603

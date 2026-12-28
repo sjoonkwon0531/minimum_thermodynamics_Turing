@@ -1,0 +1,1 @@
+interval boxes 85 polynomial inequalities per box 18 max absolute Hessian entry bound 71.12360545652635

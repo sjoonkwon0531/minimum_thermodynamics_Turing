@@ -1,0 +1,5 @@
+largest ratio of the two sides; the excess above 1 on an interval is a grid error, which halves with the cell size
+beta=0  interval, 50 to 400 cells: 1.0101 1.0050 1.0025 1.0013  square, 10 to 40 cells per side: 0.7330 0.7198 0.7134  rectangle 1 x 0.2, 50x10 and 100x20 cells: 0.9903 0.9854
+beta=1  interval, 50 to 400 cells: 1.0109 1.0054 1.0027 1.0014  square, 10 to 40 cells per side: 0.7899 0.7745 0.7668  rectangle 1 x 0.2, 50x10 and 100x20 cells: 0.9940 0.9887
+beta=10  interval, 50 to 400 cells: 1.0168 1.0085 1.0043 1.0021  square, 10 to 40 cells per side: 1.0047 0.9753 0.9583  rectangle 1 x 0.2, 50x10 and 100x20 cells: 1.0115 1.0033
+beta=100  interval, 50 to 400 cells: 1.0456 1.0239 1.0122 1.0062  square, 10 to 40 cells per side: 1.1364 1.0963 1.0555  rectangle 1 x 0.2, 50x10 and 100x20 cells: 1.0456 1.0239

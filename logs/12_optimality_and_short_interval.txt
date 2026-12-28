@@ -1,0 +1,13 @@
+R_x,R_y: M*r - M - r - 1 r + 1  R(1,1)= 0
+A only a*b*(K - 1)**2/4  d/d_dB at K=1: -a/2  trace: -K*a/4 - K*b + 3*a/4 - b
+both 4*a*b*(K - 1)**2/25  d/d_dB at K=1: -a/2  trace: -K*a/5 - 4*K*b/5 + 7*a/10 - 6*b/5
+1.2 A F=4.81569 F0=4.79579 bound(L)=4.79583 res 1.8e-11 dB/dBcrit 1.003047 Lambda 0.0200 monotone True min 0.990
+1.2 B F=4.81569 F0=4.79579 bound(L)=4.79583 res 1.3e-11 dB/dBcrit 1.003809 Lambda 0.0200 monotone True min 0.990
+2 A F=2.21713 F0=2.19722 bound(L)=2.19729 res 6.1e-12 dB/dBcrit 1.005105 Lambda 0.0200 monotone True min 0.990
+2 B F=2.21713 F0=2.19722 bound(L)=2.19729 res 4.4e-12 dB/dBcrit 1.006368 Lambda 0.0200 monotone True min 0.990
+3.5 A F=1.19547 F0=1.17557 bound(L)=1.17569 res 4.2e-12 dB/dBcrit 1.008966 Lambda 0.0200 monotone True min 0.990
+3.5 B F=1.19547 F0=1.17557 bound(L)=1.17569 res 3.3e-12 dB/dBcrit 1.011099 Lambda 0.0200 monotone True min 0.990
+B: max osc/(C D) = 0.9999999994730391
+width-4 bound at Lambda=1: 1.3336639503668315  with n=2: 2.360539341283469
+smallest slack: Thm2 width 3.9987080313608203e-10  Thm5 width 6.098899163475835e-12
+m0=2,n=4,F=3: tanh(L/2)= 0.5199018222458688  earlier 0.6351489523872873

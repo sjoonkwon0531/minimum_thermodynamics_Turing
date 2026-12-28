@@ -1,0 +1,3 @@
+'Witness98.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness98.returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness98.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]

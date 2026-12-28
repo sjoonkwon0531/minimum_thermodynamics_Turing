@@ -1,0 +1,26 @@
+===== [74] Test the drive bound inside the published models of Zhang et al. and ter Burg and Zwicker, and in the paper-1 kinetics
+bound 2 ln 3 = 2.1972
+d 1000000.0 min critical W over all rates: 2.1975 formula 2ln[(3d+1)/(d-1)] = 2.1972
+d 100 min critical W over all rates: 2.2024 formula 2ln[(3d+1)/(d-1)] = 2.2240
+d 25 min critical W over all rates: 2.2032 formula 2ln[(3d+1)/(d-1)] = 2.3054
+d 5 min critical W over all rates: 2.2046 formula 2ln[(3d+1)/(d-1)] = 2.7726
+d 2 min critical W over all rates: 2.2017 formula 2ln[(3d+1)/(d-1)] = 3.8918
+d 1.7 min critical W over all rates: 2.3483 formula 2ln[(3d+1)/(d-1)] = 4.3299
+d 1.2 min critical W over all rates: 2.1997 formula 2ln[(3d+1)/(d-1)] = 6.2710
+random R1,R2: 1855 patterning, min W 2.1994
+ter Burg-Zwicker linear threshold in dmu (h=8, D ratio 15, k=.01): {0: 0.878, 1: 0.641, 2: 0.442, 3: 0.266, 4: 0.107}
+ideal bound for h=8: dmu > 2 atanh(2/h) = 0.511; D ratio->inf, chi=0: 0.519
+h=5: bound 0.847 thr 0.835 | dilute phi0=.002 h=8 D inf thr 5.106
+paper 1: delta, a_A,a_B, dR_A/dln a_A, M1=2(P-Q), force F_A, 2 tanh(F_A/4)
+1.0000 a 1.2224 b 0.776 dR 9.859e-01 M1 1.7831 F_A 5.960 bound 1.8067
+0.5000 a 1.2610 b 0.390 dR 4.904e-01 M1 1.7313 F_A 5.274 bound 1.7328
+0.1000 a 1.2903 b 0.097 dR 6.607e-02 M1 1.3841 F_A 3.885 bound 1.4984
+0.0500 a 1.2938 b 0.062 dR 1.137e-02 M1 1.1053 F_A 3.426 bound 1.3890
+0.0396 a 1.2946 b 0.054 dR -4.783e-05 M1 0.9995 F_A 3.298 bound 1.3550
+0.0350 a 1.2949 b 0.051 dR -5.104e-03 M1 0.9425 F_A 3.236 bound 1.3379
+0.0200 a 1.2960 b 0.040 dR -2.161e-02 M1 0.6888 F_A 3.000 bound 1.2702
+0.0100 a 1.2967 b 0.033 dR -3.264e-02 M1 0.4231 F_A 2.805 bound 1.2103
+
+===== [76] Random test of the drive bound for stationary Turing onset at any strength of non-conservation
+stationary Turing cases 20497 violations 0 smallest D tanh(F/4) 1.0229 t8
+

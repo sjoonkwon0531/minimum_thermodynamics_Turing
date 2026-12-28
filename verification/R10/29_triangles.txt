@@ -1,0 +1,4 @@
+draws 30000 Gamma below cutoff 3399 with singular and indefinite Hessians and residual tests
+B11 min slack 0.4676024101269862 nontrivial B10 cases 53 min pointwise slack 0.467602410126986
+min R9 combined slack 0.4676024101269862
+double roots 773 minimum S-1-2chi 0.5139810766780085

@@ -1,0 +1,21 @@
+(1) networks 20000, of these 8198 with two components; largest excess of the range of v over tanh(A_e/4): 0.0e+00, of |r_i| over its bound: 1.1e-16; largest |r_i|/tanh(A_e/4): 0.9995  t3
+(2) species 2: networks 222380, with a zero growth rate at K>0: 18293, violations 0, smallest sum of M_e tanh(F_e/4): 1.0035; uniform state at K=0: {'stable': 559, 'stable, conserved amount': 308, 'marginal': 0, 'unstable': 17426}; smallest sum if stable: 1.0249; largest residual if stable: 2.2e-12  t65
+(2) species 3: networks 248985, with a zero growth rate at K>0: 18074, violations 0, smallest sum of M_e tanh(F_e/4): 1.0021; uniform state at K=0: {'stable': 796, 'stable, conserved amount': 290, 'marginal': 0, 'unstable': 16988}; smallest sum if stable: 1.2818; largest residual if stable: 3.8e-13  t112
+(2) species 4: networks 249992, with a zero growth rate at K>0: 11988, violations 0, smallest sum of M_e tanh(F_e/4): 1.0385; uniform state at K=0: {'stable': 679, 'stable, conserved amount': 74, 'marginal': 0, 'unstable': 11235}; smallest sum if stable: 1.3762; largest residual if stable: 8.7e-13  t165
+(2) total: networks 721357, with a zero growth rate 48355, stable 2034, stable with a conserved amount 672, marginal 0, unstable 45649
+finite-K checks: 48355 min slack Eq. (7): 6.189091905639543e-09 min weighted slack: 4.0280889734845005e-11
+(3) one driven reaction, M=2: networks 391696, with a zero growth rate at K>0: 20348; smallest |affinity| for 2, 3, 4 species: ['2.202', '2.281', '2.267'] bound 2.1972  t200
+(3) species 2, driven (2, 1), orders (2, 0), catalyzed driven: smallest affinity 2.1973, bound 2.1972, feedback 1.000010, stability -1.1e-09  t201
+(3) species 3, driven (2, 1), orders (2, 0, 0), catalyzed driven: smallest affinity 2.1973, bound 2.1972, feedback 1.000010, stability -1.0e-09  t204
+(3) species 3, driven (2, 1), orders (1, 0, 1), catalyzed driven: smallest affinity 2.1973, bound 2.1972, feedback 1.000010, stability -1.0e-09  t209
+(3) species 3, driven (2, 1), orders (0, 0, 2), catalyzed driven: smallest affinity 2.1973, bound 2.1972, feedback 1.000010, stability -1.0e-09  t215
+(3) species 3, driven (2, 1), orders (3, 0, 0), catalyzed driven: smallest affinity 1.3863, bound 1.3863, feedback 1.000010, stability -1.1e-09  t219
+(3) species 3, driven (0, 1), orders (2, 0, 0), catalyzed driven: smallest affinity nan, bound 2.1972, feedback 1.748901, stability -1.7e-16  t219
+(3) species 3, driven (2, 1), orders (2, 0, 0), catalyzed (3, 1): smallest affinity nan, bound 2.1972, feedback 0.004093, stability -6.9e-14  t224
+(3) species 3, driven (0, 2), orders (2, 0, 0), catalyzed (2, 1): smallest affinity 2.1973, bound 2.1972, feedback 1.000010, stability -1.6e-09  t228
+(3) species 4, driven (2, 1), orders (2, 0, 0, 0), catalyzed driven: smallest affinity 2.1973, bound 2.1972, feedback 1.000010, stability -1.5e-09  t236
+(3) species 4, driven (2, 1), orders (1, 0, 1, 0), catalyzed driven: smallest affinity 2.1973, bound 2.1972, feedback 1.000010, stability -1.0e-09  t245
+(3) species 4, driven (2, 1), orders (0, 0, 1, 1), catalyzed driven: smallest affinity 2.1973, bound 2.1972, feedback 1.000010, stability -1.0e-09  t253
+(4) weak exchange 1e-01: affinity of the driven reaction 1.0986, largest loop affinity 1.0986, path force 1.8871, ratio 1.71768
+(4) weak exchange 1e-03: affinity of the driven reaction 1.0986, largest loop affinity 1.0986, path force 2.1932, ratio 1.99637
+(4) weak exchange 1e-06: affinity of the driven reaction 1.0986, largest loop affinity 1.0986, path force 2.1972, ratio 2.00000

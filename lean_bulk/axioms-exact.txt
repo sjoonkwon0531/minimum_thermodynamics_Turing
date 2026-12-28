@@ -1,0 +1,3 @@
+'Interior.homogenize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.octic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.stationaryIsolation' depends on axioms: [propext, Classical.choice, Quot.sound]

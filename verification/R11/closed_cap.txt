@@ -1,0 +1,2 @@
+300 balanced networks, full feedback columns and individual absolute orders preserved
+100 double-coincidence fixtures, exact total order and contact restored

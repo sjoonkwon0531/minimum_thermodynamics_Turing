@@ -1,0 +1,4 @@
+'Interior.reflectZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.positiveBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.oneShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.minimumAndTransport' depends on axioms: [propext, Classical.choice, Quot.sound]

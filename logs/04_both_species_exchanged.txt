@@ -1,0 +1,42 @@
+===== [128] Threshold drive below which the two-extremum comparison excludes every pattern when both species are exchanged
+m 2 onset bound 2.1972 [('local', np.float64(2.197224614622378), array([ -7.66, -13.94,   9.68,   4.29,   2.29,   2.2 ])), ('nonlocal', np.float64(2.2131104797464354), array([-9.46, -7.91,  8.33, -4.05, -4.06,  2.21]))] t34
+m 3 onset bound 1.3863 [('local', np.float64(1.3862943953943563), array([ -7.62, -13.33,   9.38,   2.89,   2.31,   1.39])), ('nonlocal', np.float64(1.4100630284638607), array([-6.76, -8.21,  8.1 , -3.34, -3.34,  1.41]))] t70
+m 4 onset bound 1.0217 [('local', np.float64(1.0216516218706468), array([ -7.27, -12.08,   7.36,   1.71,   0.79,   1.02])), ('nonlocal', np.float64(1.053258121694416), array([-4.61, -6.61,  9.02,  0.7 ,  0.7 ,  1.05]))] t104
+m 6 onset bound 0.6729 [('local', np.float64(0.6729444899115573), array([ -8.1 , -13.33,   9.93,   1.6 ,   1.33,   0.67])), ('nonlocal', np.float64(0.7199781542018128), array([-12.35, -13.66,   6.27,   5.  ,   5.  ,   0.72]))] t135
+<run>:25: RuntimeWarning: invalid value encountered in log
+
+===== [130] Precise minimum of the drive at which the comparison argument fails, in reduced variables, with a check of the explicit two-cycle
+m 1.5 onset bound 3.21888 comparison fails first at F_ext = 2.68459 ratio 0.8340 [ 1.193 -1.491  1.083  0.408 12.   ] t15
+m 2 onset bound 2.19722 comparison fails first at F_ext = 1.98575 ratio 0.9038 [ 0.944 -1.041  0.804  0.238  0.272] t31
+m 2.5 onset bound 1.69460 comparison fails first at F_ext = 1.57164 ratio 0.9274 [ 0.763 -0.809  0.641  0.168  0.124] t47
+m 3 onset bound 1.38629 comparison fails first at F_ext = 1.30167 ratio 0.9390 [ 0.638 -0.664  0.535  0.129  0.115] t62
+m 4 onset bound 1.02165 comparison fails first at F_ext = 0.97064 ratio 0.9501 [ 0.479 -0.491  0.403  0.089  0.152] t78
+m 6 onset bound 0.67294 comparison fails first at F_ext = 0.64508 ratio 0.9586 [ 0.32  -0.325  0.27   0.055  0.222] t96
+symmetric family m 2 (np.float64(2.189215358931553), np.float64(0.9512520868113523), np.float64(0.6189816360601003))
+symmetric family m 3 (np.float64(1.4945242070116862), np.float64(0.6459098497495827), np.float64(0.4243071786310518))
+
+===== [132] Targeted search for finite-amplitude patterns inside the window that the comparison argument leaves open
+networks in the window: 500 F_ext range 2.014-2.190
+boost 0.0 networks 500 converged starts 5564 of 6000 with nonuniform state 0 max uniform-state error 5.6e-15 t199
+boost 2.0 networks 336 converged starts 2957 of 4032 with nonuniform state 33  t284
+
+===== [134] Check the steps of the two-exchange theorem on random networks with several routes, and case of ordered decay rates
+M*tanh(Fext/4)=0.499: networks 18143, U not increasing 1, more than one crossing 5, product U*V not increasing 0, min slope 0.0274  t2
+M*tanh(Fext/4)=0.75: networks 17097, U not increasing 1, more than one crossing 7, product U*V not increasing 0, min slope 0.0346  t4
+M*tanh(Fext/4)=0.95: networks 17141, U not increasing 2, more than one crossing 5, product U*V not increasing 118, min slope -0.6490  t6
+
+===== [136] Resolve the exceptions in 50-digit arithmetic and compute the improved constant
+networks 18143 flagged 5
+  max|ln U/V| nan  min dlnU step nan | 50 digits: min slope U 1.0000, min slope of U*V 2.0000, sign changes of U-V 1
+  max|ln U/V| nan  min dlnU step nan | 50 digits: min slope U 0.5443, min slope of U*V 1.5443, sign changes of U-V 1
+  max|ln U/V| nan  min dlnU step nan | 50 digits: min slope U 0.9932, min slope of U*V 1.9932, sign changes of U-V 1
+  max|ln U/V| nan  min dlnU step nan | 50 digits: min slope U 1.0000, min slope of U*V 2.0000, sign changes of U-V 1
+  max|ln U/V| nan  min dlnU step nan | 50 digits: min slope U 0.6313, min slope of U*V 1.6313, sign changes of U-V 1
+M 1.5 proved constant 1.7433, simple constant 1.3863, onset bound 3.2189, ratio 0.542
+M 2 proved constant 1.3152, simple constant 1.0217, onset bound 2.1972, ratio 0.599
+M 3 proved constant 0.8894, simple constant 0.6729, onset bound 1.3863, ratio 0.642
+M 4 proved constant 0.6740, simple constant 0.5026, onset bound 1.0217, ratio 0.660
+M 6 proved constant 0.4551, simple constant 0.3341, onset bound 0.6729, ratio 0.676
+M 20 proved constant 0.1396, simple constant 0.1000, onset bound 0.2002, ratio 0.697
+samples 357341 min margin of the two inequalities: 1.68e-09, -2.42e-01
+

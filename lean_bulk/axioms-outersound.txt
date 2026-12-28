@@ -1,0 +1,6 @@
+'OuterNat.halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuterNat.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuterNat.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuterNat.downBound' depends on axioms: [propext]
+'OuterNat.upBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuterNat.acceptedSqrt' depends on axioms: [propext]

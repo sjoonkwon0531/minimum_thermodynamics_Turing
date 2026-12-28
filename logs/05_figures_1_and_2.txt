@@ -1,0 +1,5 @@
+layout check: 7.01 in wide (target 7.0 in); found {'cut': [1]}
+saved in (work folder)/.cache: whole.png crop_0.png crop_1.png
+1995 922 folds>1% 996 max reduction 0.2850219791961882 min 2.205715111997115 2x 163 0.2917581641697551 2.2069440325567236 off range 24
+layout check: 7.01 in wide (target 7.0 in); found {'overlaps': [('No pattern', 'bottom spine of axes 1')], 'cut': [0, 1, 2]}
+saved in (work folder)/.cache: whole.png crop_0.png crop_1.png crop_2.png crop_3.png

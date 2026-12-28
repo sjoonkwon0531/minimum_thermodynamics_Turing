@@ -1,0 +1,134 @@
+===== [79] Multi-component test: response bound with diffusion as a bath, search for counterexamples, textbook models
+T1 response bound: samples 6000 max |response|/tanh(F/4) = 0.9991 t1
+N 2 catalysed reactions 1 tried 521268 Turing 935 violations 0 min M*tanh(F/4) 1.058 no self-amplifying species: 0
+N 2 catalysed reactions 2 tried 469327 Turing 972 violations 0 min M*tanh(F/4) 1.515 no self-amplifying species: 0
+N 2 catalysed reactions 3 tried 452834 Turing 977 violations 0 min M*tanh(F/4) 2.146 no self-amplifying species: 0
+N 3 catalysed reactions 1 tried 443216 Turing 774 violations 0 min M*tanh(F/4) 1.300 no self-amplifying species: 121
+N 3 catalysed reactions 2 tried 406555 Turing 1196 violations 0 min M*tanh(F/4) 2.011 no self-amplifying species: 218
+N 3 catalysed reactions 3 tried 384627 Turing 1487 violations 0 min M*tanh(F/4) 2.230 no self-amplifying species: 299
+N 4 catalysed reactions 1 tried 371946 Turing 473 violations 0 min M*tanh(F/4) 1.577 no self-amplifying species: 107
+N 4 catalysed reactions 2 tried 335736 Turing 733 violations 0 min M*tanh(F/4) 2.655 no self-amplifying species: 168
+N 4 catalysed reactions 3 tried 326667 Turing 1068 violations 0 min M*tanh(F/4) 3.471 no self-amplifying species: 309
+<run>:54: RuntimeWarning: invalid value encountered in scalar divide
+
+===== [81] Minimum drive in reversible Brusselator, Schnakenberg and Gray-Scott models, tightness for higher total order, and full text of Owen et al.
+reversible Brusselator             total order 2  min F 2.1973  (bound 2.1972)  s0 -1.9e+00 det ratio -1.6e-08
+reversible Schnakenberg            total order 2  min F 2.2093  (bound 2.1972)  s0 -8.3e-02 det ratio -3.1e-06
+reversible Gray-Scott              total order 2  min F 2.1973  (bound 2.1972)  s0 -6.3e-08 det ratio -1.4e-08
+t44
+mutual catalysis, orders 1+1       total order 2  min F 0.0001  (bound 2.1972)  s0 -1.2e+04 det ratio 1.0e+00
+mutual catalysis, orders 2+1       total order 3  min F 0.0001  (bound 1.3863)  s0 -6.3e+01 det ratio 1.0e+00
+t98
+
+===== [83] Tightness of the N-component bound with several catalysed reactions, onset enforced
+control: 0->A by A^2, N=2                      order 2 minF 2.1972 bound 2.1972 lambda 1.000000 stab -2.68e-14 M*tanh 1.0000 t0
+series 0->A->B, both by B (1+1)                order 2 minF 2.1972 bound 2.1972 lambda 1.000000 stab 0.00e+00 M*tanh 1.0000 t3
+  same, uniform state allowed unstable         order 2 minF 2.1972 bound 2.1972 lambda 1.000000 stab 2.12e-14 M*tanh 1.0000 t3
+mutual: 0->A by B, 0->B by A (1+1)             order 2 minF 7.9545 bound 2.1972 lambda 0.966128 stab -9.35e-03 M*tanh 1.9264 t4
+
+===== [85] All three-species placements of two first-order catalysed reactions, and strict-stability checks
+series 0-A-B both by B, N=2, strict          order 2 per-species 2 minF 2.5194 bound 2.1972 feasible False lambda 0.99858 stab -1.0e-03 t6
+0-A by B^2, A-B by B, N=2, strict            order 3 per-species 3 minF 1.7249 bound 1.3863 feasible False lambda 0.99831 stab -1.0e-03 t11
+three in series by C, N=3, strict            order 3 per-species 3 minF 2.1982 bound 1.3863 feasible True lambda 1.00000 stab -1.0e-03 t23
+N=3 (0, 1) by 1, (0, 1) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -3.4e-02 t23
+N=3 (0, 1) by 1, (0, 2) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -4.2e-02 t23
+N=3 (0, 1) by 1, (0, 3) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -1.1e-02 t25
+N=3 (0, 1) by 1, (1, 2) by 2                 order 2 per-species 1 minF 11.9730 bound 2.1972 feasible False lambda 0.99499 stab -1.5e-03 t25
+N=3 (0, 1) by 1, (1, 3) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -3.7e-03 t25
+N=3 (0, 1) by 1, (2, 3) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -2.2e-03 t26
+N=3 (0, 2) by 1, (0, 1) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -1.4e-03 t28
+N=3 (0, 2) by 1, (0, 2) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -2.9e-03 t28
+N=3 (0, 2) by 1, (0, 3) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -1.1e-03 t28
+N=3 (0, 2) by 1, (1, 2) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -1.9e-03 t28
+N=3 (0, 2) by 1, (1, 3) by 2                 order 2 per-species 1 minF 12.0110 bound 2.1972 feasible False lambda 0.99441 stab -1.0e-03 t31
+N=3 (0, 2) by 1, (2, 3) by 2                 order 2 per-species 1 minF 4.2518 bound 2.1972 feasible False lambda 0.99752 stab -1.0e-03 t33
+N=3 (0, 3) by 1, (0, 1) by 2                 order 2 per-species 1 minF 11.6855 bound 2.1972 feasible False lambda 0.99499 stab -1.0e-03 t36
+N=3 (0, 3) by 1, (0, 2) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -4.4e-03 t36
+N=3 (0, 3) by 1, (0, 3) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -1.2e-03 t37
+N=3 (0, 3) by 1, (1, 2) by 2                 order 2 per-species 1 minF 2.8873 bound 2.1972 feasible False lambda 1.00000 stab -1.2e-20 t39
+N=3 (0, 3) by 1, (1, 3) by 2                 order 2 per-species 1 minF 2.6236 bound 2.1972 feasible False lambda 0.99762 stab -1.0e-03 t41
+N=3 (0, 3) by 1, (2, 3) by 2                 order 2 per-species 1 minF 2.4698 bound 2.1972 feasible False lambda 0.99788 stab -1.0e-03 t44
+N=3 (1, 2) by 1, (0, 1) by 2                 order 2 per-species 1 minF 11.9730 bound 2.1972 feasible False lambda 0.99499 stab -1.5e-03 t45
+N=3 (1, 2) by 1, (0, 2) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -2.0e-03 t45
+N=3 (1, 2) by 1, (0, 3) by 2                 order 2 per-species 1 minF 3.0567 bound 2.1972 feasible False lambda 0.99736 stab -1.0e-03 t48
+N=3 (1, 2) by 1, (1, 2) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -1.9e-03 t48
+N=3 (1, 2) by 1, (1, 3) by 2                 order 2 per-species 1 minF 12.0297 bound 2.1972 feasible False lambda 0.99498 stab -1.0e-03 t50
+N=3 (1, 2) by 1, (2, 3) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -1.2e-03 t50
+N=3 (1, 3) by 1, (0, 1) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -1.0e-03 t51
+N=3 (1, 3) by 1, (0, 2) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -2.3e-02 t51
+N=3 (1, 3) by 1, (0, 3) by 2                 order 2 per-species 1 minF 2.6123 bound 2.1972 feasible False lambda 0.99770 stab -1.0e-03 t54
+N=3 (1, 3) by 1, (1, 2) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -2.1e-03 t54
+N=3 (1, 3) by 1, (1, 3) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -1.1e-03 t55
+N=3 (1, 3) by 1, (2, 3) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -1.1e-03 t55
+N=3 (2, 3) by 1, (0, 1) by 2                 order 2 per-species 1 minF 3.3323 bound 2.1972 feasible False lambda 1.00000 stab 9.2e-17 t57
+N=3 (2, 3) by 1, (0, 2) by 2                 order 2 per-species 1 minF 11.9728 bound 2.1972 feasible False lambda 0.99499 stab -3.8e-02 t58
+N=3 (2, 3) by 1, (0, 3) by 2                 order 2 per-species 1 minF 2.6057 bound 2.1972 feasible False lambda 0.99756 stab -1.0e-03 t60
+N=3 (2, 3) by 1, (1, 2) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -1.0e-03 t60
+N=3 (2, 3) by 1, (1, 3) by 2                 order 2 per-species 1 minF 11.9728 bound 2.1972 feasible False lambda 0.99499 stab -1.1e-03 t61
+N=3 (2, 3) by 1, (2, 3) by 2                 order 2 per-species 1 minF 11.9729 bound 2.1972 feasible False lambda 0.99499 stab -3.6e-03 t61
+
+===== [87] Tight onset constraint, infimum for mixed catalysts, and independent dispersion check with explicit rate laws
+series both by B, N=2                    strict 0.001 order 2 minF nan bound 2.1972 feasible False t1
+series both by B, N=2                    strict 1e-06 order 2 minF nan bound 2.1972 feasible False t1
+series both by B, N=2                    strict 1e-09 order 2 minF nan bound 2.1972 feasible False t2
+N=3: 0-C by A, B-C by B                  strict 0.001 order 2 minF nan bound 2.1972 feasible False t5
+N=3: 0-C by A, B-C by B                  strict 1e-06 order 2 minF nan bound 2.1972 feasible False t6
+N=3: 0-C by A, B-C by B                  strict 1e-09 order 2 minF nan bound 2.1972 feasible False t7
+N=3: three in series by C                strict 1e-06 order 3 minF nan bound 1.3863 feasible False t7
+N=2 mutual 1+1                           strict 1e-09 order 2 minF nan bound 2.1972 feasible False t8
+t 7.647817850112915
+
+===== [89] Two-stage optimisation: soft penalty, then feasible-first refinement; dispersion check
+N=2: 0-A by B, A-B by B            strict 0.001 order 2 minF nan bound 2.1972 feasible False lam 1.00758 t4
+N=2: 0-A by B, A-B by B            strict 1e-05 order 2 minF nan bound 2.1972 feasible False lam 1.00159 t8
+N=2: 0-A by B, A-B by B            strict 1e-07 order 2 minF nan bound 2.1972 feasible False lam 1.05268 t12
+N=3: 0-C by A, B-C by B            strict 0.001 order 2 minF nan bound 2.1972 feasible False lam 1.00000 t26
+N=3: 0-C by A, B-C by B            strict 1e-05 order 2 minF nan bound 2.1972 feasible False lam 1.00037 t31
+N=3: 0-C by A, B-C by B            strict 1e-07 order 2 minF nan bound 2.1972 feasible False lam 1.00026 t36
+N=3: 0-A-B-C all by C              strict 1e-07 order 3 minF nan bound 1.3863 feasible False lam 1.00023 t44
+N=2 mutual: 0-A by B, 0-B by A     strict 1e-07 order 2 minF nan bound 2.1972 feasible False lam 1.00000 t45
+t 45.25511288642883
+
+===== [91] Minimise the drive starting from genuine Turing cases found by random sampling
+control 0-A by A^2, N=2              order 2 NO Turing case in 800000 samples t1
+0-A by B, A-B by B, N=2              order 2 NO Turing case in 800000 samples t3
+0-B by B, A-B by B, N=2              order 2 NO Turing case in 800000 samples t4
+mutual 0-A by B, 0-B by A, N=2       order 2 NO Turing case in 800000 samples t6
+0-C by A, B-C by B, N=3              order 2 NO Turing case in 800000 samples t9
+0-A-B-C all by C, N=3                order 3 minF 2.1977 bound 1.3863 ratio M*tanh 1.5003 (cases 427/800000) t19
+     explicit rate laws: growth at K=0 -3.91e+07, max 9.71e+07 at K=56.2, at largest K -1.58e+08
+0-A-B both by C, N=3                 order 2 NO Turing case in 800000 samples t22
+A-B, B-C both by C, N=3              order 2 minF 2.1975 bound 2.1972 ratio M*tanh 1.0001 (cases 700/800000) t32
+     explicit rate laws: growth at K=0 -2.81e-01, max 4.58e+01 at K=10, at largest K 2.33e+01
+t 32.274651527404785
+
+===== [93] Order-3 tightness with four species, and distinct catalysts each of first order
+A-B, B-C, C-D all by D, N=4          order 3 minF 1.9858 bound 1.3863 ratio M*tanh 1.3780 (cases 705/800000) t31
+     explicit rate laws: growth at K=0 -1.39e+01, max 1.95e+02 at K=3.16, at largest K -4.31e+03
+A-B by C^2, B-C by C, N=3            order 3 minF 1.3864 bound 1.3863 ratio M*tanh 1.0001 (cases 3614/800000) t44
+     explicit rate laws: growth at K=0 -3.50e+03, max 1.18e+06 at K=1.78e+03, at largest K 1.18e+06
+(1, 2) by 1, (1, 2) by 2, N=3        order 2 NO Turing case in 1000000 samples t50
+(1, 2) by 1, (1, 2) by 3, N=3        order 2 NO Turing case in 1000000 samples t54
+(1, 2) by 1, (1, 3) by 2, N=3        order 2 minF 2.8877 bound 2.1972 ratio M*tanh 1.2362 (cases 420/1000000) t62
+     explicit rate laws: growth at K=0 -1.10e+03, max 1.49e+05 at K=100, at largest K 1.49e+05
+(1, 2) by 1, (1, 3) by 3, N=3        order 2 minF 4.2489 bound 2.1972 ratio M*tanh 1.5730 (cases 108/1000000) t69
+     explicit rate laws: growth at K=0 -7.36e-01, max 1.84e-01 at K=0.178, at largest K -8.59e+00
+(1, 2) by 2, (1, 3) by 3, N=3        order 2 NO Turing case in 1000000 samples t74
+(1, 2) by 3, (1, 3) by 2, N=3        order 2 NO Turing case in 1000000 samples t78
+N=4 [(1, 3, {3: 1}), (2, 4, {4: 1})] order 2 minF 3.3357 bound 2.1972 ratio M*tanh 1.3652 (cases 66/1000000) t93
+     explicit rate laws: growth at K=0 -3.39e-06, max 3.55e-06 at K=0.0316, at largest K -1.13e-04
+N=4 [(1, 3, {4: 1}), (2, 4, {3: 1})] order 2 minF 2.8888 bound 2.1972 ratio M*tanh 1.2365 (cases 168/1000000) t108
+     explicit rate laws: growth at K=0 -2.01e+01, max 1.64e+01 at K=10, at largest K -3.65e+01
+N=4 [(1, 2, {3: 1}), (2, 3, {4: 1})] order 2 minF 2.1975 bound 2.1972 ratio M*tanh 1.0001 (cases 148/1000000) t123
+     explicit rate laws: growth at K=0 -9.19e-03, max 1.10e-01 at K=5.62, at largest K -2.16e-01
+N=4 [(1, 2, {4: 1}), (2, 3, {3: 1})] order 2 minF 2.1975 bound 2.1972 ratio M*tanh 1.0001 (cases 100/1000000) t139
+     explicit rate laws: growth at K=0 -9.27e-05, max 4.97e-04 at K=100, at largest K 4.83e-04
+N=4 [(1, 2, {3: 1}), (2, 4, {4: 1})] order 2 minF 2.1981 bound 2.1972 ratio M*tanh 1.0003 (cases 93/1000000) t156
+     explicit rate laws: growth at K=0 -6.54e-06, max 3.55e-06 at K=3.16, at largest K -4.30e-05
+t 156.07311916351318
+
+===== [95] Link path force F to external affinities: test F <= largest there-and-back force; one fuelled reaction case
+N=2: two driven edges max F/Fext 1.0000 violations 0; one fuelled edge max F/Fext 1.0000 violations 0, max F/affinity 1.0000  t1
+N=3: two driven edges max F/Fext 1.0000 violations 0; one fuelled edge max F/Fext 1.0000 violations 0, max F/affinity 1.9999  t3
+N=4: two driven edges max F/Fext 1.0000 violations 0; one fuelled edge max F/Fext 1.0000 violations 0, max F/affinity 1.9998  t5
+

@@ -1,0 +1,6 @@
+'Sparse.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sparse.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sparse.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sparse.returnEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sparse.triangleCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sparse.compressionCost' depends on axioms: [propext, Classical.choice, Quot.sound]

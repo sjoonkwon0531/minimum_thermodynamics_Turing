@@ -1,0 +1,2 @@
+both exchanged 0 cases 1995 mesh 3200 largest minimizing index 3 mismatches 0
+both exchanged 1 cases 908 mesh 3200 largest minimizing index 7 mismatches 0

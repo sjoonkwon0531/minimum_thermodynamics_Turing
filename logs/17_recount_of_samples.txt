@@ -1,0 +1,12 @@
+{'case1': 9531, 'case2': 9273, 'skipped': 1196} at 0.999 of the bound 9410 violations {'l': np.int64(0), 'U': np.int64(0), 'T': np.int64(0), 'phi': np.int64(0), 'Phi': np.int64(0), 'c1': np.int64(0)} min T/scale 3.525839472404482e-06 t35
+kept 18804 nominal .999 9410 actual .999 8298 capped at 12 1672 capped among nominal 1112 M at floor 2105 smallest ratio 0.30008391224893893
+kernel test evaluated 3940 step functions 1940 max ratio 0.999999999473 beta max 20.00459062628633 L 0.3679615880848729 12.166814631691029
+2 1 2785 min gap 0.1403026005106116 viol 0 min Fc 2.3816593645894004 F0 2.1972245773362196 earlier bound slack min 0.6826584087833405
+3 1 7055 min gap 0.06033566677276503 viol 0 min Fc 1.7643285486662768 F0 1.3862943611198906 earlier bound slack min 0.28283413042610883
+4 2 2580 min gap 0.06016176779318849 viol 0 min Fc 2.521107948163025 F0 2.1972245773362196 earlier bound slack min 0.5785816889594049
+3 2 720 min gap 0.09299790646489692 viol 0 min Fc 3.553892345664652 F0 3.2188758248682006 earlier bound slack min 0.9973411867863629
+5 1 12685 min gap 0.09822899904416893 viol 0 min Fc 0.9943354219061296 F0 0.8109302162163288 earlier bound slack min 0.1246221422139957
+closed total 25825 Lambda>.05 25265 limit s=0 13170 finite 12655 violations all 0 min gap 0.06016176779318849 finite & >.05 12326 limit & >.05 12939
+<string>:14: RuntimeWarning: overflow encountered in exp
+<string>:16: RuntimeWarning: overflow encountered in exp
+<string>:17: RuntimeWarning: divide by zero encountered in divide

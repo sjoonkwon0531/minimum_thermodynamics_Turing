@@ -1,0 +1,20 @@
+turning points detected: {(0, 'lowest point'): 1295, (0, 'excluded: ends equal'): 37, (0, 'higher than the lowest point'): 3, (1, 'lowest point'): 510, (1, 'excluded: ends equal'): 24, (1, 'higher than the lowest point'): 11, (1, 'higher than the lowest point, not found on the finer grid'): 54}
+  excluded with equal ends: 61, of these below the onset: 0, largest end difference 7.4e-05
+one exchanged {'fold': 1295, 'onset': 700}
+  not resolved: []  oscillatory: []
+  first mode above 1: 237  subcritical by the expansion: 1295  supercritical: 700
+  folds more than 1% below the onset: 1068, less than 0.01%: 21  smallest and largest reduction: 1.31e-08 0.2850  lowest Fc: 2.2057  largest relative grid difference of a fold: 0.0016
+  cells of the coarse grid: {96: 1995}  end of the segment: {'range': 1911, 'near mirror-symmetric state': 21, 'near uniform state': 63}
+  near uniform state: 63  contrast of a_A 1.00e-05 to 1.51e-05, largest contrast of a_B 9.13e-06, largest mirror asymmetry 1.51e-05
+  near mirror-symmetric state: 21  contrast of a_A 1.56e-02 to 4.76e-01, largest contrast of a_B 4.86e-02, largest mirror asymmetry 1.44e-05
+  states: 47664  monotonic: 26711  not monotonic: 20953  of these covered by condition (b) or the short-interval result: 10505
+  violations: 0  smallest distance to the bound: monotonic 0.0021, not monotonic 0.0030  a_B at max a_A above a_B at min a_A: 0
+both exchanged {'onset': 396, 'fold': 510, 'first instability oscillatory': 2}
+  not resolved: []  oscillatory: [834, 838]
+  first mode above 1: 125  subcritical by the expansion: 510  supercritical: 396
+  folds more than 1% below the onset: 215, less than 0.01%: 38  smallest and largest reduction: 1.25e-08 0.2923  lowest Fc: 2.2069  largest relative grid difference of a fold: 0.0015
+  cells of the coarse grid: {96: 903, 192: 1, 384: 2}  end of the segment: {'range': 860, 'near mirror-symmetric state': 31, 'near uniform state': 13, 'steps': 2}
+  near uniform state: 13  contrast of a_A 1.03e-05 to 1.46e-05, largest contrast of a_B 7.47e-06, largest mirror asymmetry 1.46e-05
+  near mirror-symmetric state: 31  contrast of a_A 3.36e-03 to 1.17e+00, largest contrast of a_B 7.40e-02, largest mirror asymmetry 2.78e-05
+  states: 22422  monotonic: 6522  not monotonic: 15900  of these covered by condition (b) or the short-interval result: 3903
+  violations: 0  smallest distance to the bound: monotonic 0.0071, not monotonic 0.0067  a_B at max a_A above a_B at min a_A: 0

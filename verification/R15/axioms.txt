@@ -1,0 +1,5 @@
+'Matched.other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matched.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matched.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matched.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matched.slope' depends on axioms: [propext, Classical.choice, Quot.sound]

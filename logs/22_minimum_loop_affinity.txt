@@ -1,0 +1,32 @@
+Brusselator                        total order 2  min F 2.1972  (bound 2.1972)  s0 -2.0e+02 det ratio -1.0e-06
+Schnakenberg                       total order 2  min F 2.1974  (bound 2.1972)  s0 -2.2e-01 det ratio -1.0e-06
+Gray-Scott                         total order 2  min F 2.1972  (bound 2.1972)  s0 -2.2e-03 det ratio -1.0e-06
+Brusselator, order 1.25            total order 1.25  min F 4.3945  (bound 4.3944)  s0 -4.2e-03 det ratio -1.0e-06
+Brusselator, order 4               total order 4  min F 1.0217  (bound 1.0217)  s0 -1.1e+00 det ratio -1.0e-06
+Brusselator, order 1.5             total order 1.5  min F 3.2189  (bound 3.2189)  s0 -1.7e-04 det ratio -1.0e-06
+3 A-B(C) B-C(C)                      order 2 minF 2.1975 bound 2.1972 ratio M*tanh 1.0001 (cases 1727/2000000) t132
+Brusselator, order 5               total order 5  min F 0.8109  (bound 0.8109)  s0 -5.0e+00 det ratio -1.0e-06
+3 A-B(C2) B-C(C)                     order 3 minF 1.3864 bound 1.3863 ratio M*tanh 1.0001 (cases 8854/2000000) t156
+3 A-B(A) A-C(B)                      order 2 minF 2.8877 bound 2.1972 ratio M*tanh 1.2362 (cases 879/2000000) t178
+4 A-B(C) B-C(D)                      order 2 minF 2.1975 bound 2.1972 ratio M*tanh 1.0001 (cases 307/2000000) t179
+3 A-B(A) A-C(C)                      order 2 minF 4.2482 bound 2.1972 ratio M*tanh 1.5729 (cases 254/2000000) t200
+4 A-B(D) B-C(C)                      order 2 minF 2.1975 bound 2.1972 ratio M*tanh 1.0001 (cases 198/2000000) t219
+4 A-B(C) B-D(D)                      order 2 minF 2.1975 bound 2.1972 ratio M*tanh 1.0001 (cases 203/2000000) t240
+4 A-C(D) B-D(C)                      order 2 minF 2.8878 bound 2.1972 ratio M*tanh 1.2362 (cases 341/2000000) t257
+4 A-C(C) B-D(D)                      order 2 minF 3.3329 bound 2.1972 ratio M*tanh 1.3644 (cases 122/2000000) t277
+Brusselator              M=2     F_c 2.197227  bound 2.197225  difference 2.67e-06  largest real part at K=0: -2.0e+02, at K>0: 2.1e+04
+Schnakenberg             M=2     F_c 2.197433  bound 2.197225  difference 2.08e-04  largest real part at K=0: -2.2e-01, at K>0: 9.9e-03
+Gray-Scott               M=2     F_c 2.197232  bound 2.197225  difference 7.42e-06  largest real part at K=0: -2.2e-03, at K>0: 2.9e-02
+Brusselator, order 1.25  M=1.25  F_c 4.394458  bound 4.394449  difference 8.92e-06  largest real part at K=0: -4.2e-03, at K>0: 1.1e+00
+Brusselator, order 1.5   M=1.5   F_c 3.218881  bound 3.218876  difference 4.82e-06  largest real part at K=0: -1.7e-04, at K>0: 4.9e-02
+Brusselator, order 4     M=4     F_c 1.021652  bound 1.021651  difference 1.07e-06  largest real part at K=0: -1.1e+00, at K>0: 3.8e+02
+Brusselator, order 5     M=5     F_c 0.810931  bound 0.810930  difference 8.36e-07  largest real part at K=0: -5.0e+00, at K>0: 1.6e+03
+3 A-B(C) B-C(C)          M=2     F_c 2.197491  bound 2.197225  difference 2.67e-04  largest real part at K=0: -1.7e+07, at K>0: 1.4e+09
+3 A-B(C2) B-C(C)         M=3     F_c 1.386444  bound 1.386294  difference 1.50e-04  largest real part at K=0: -3.6e+05, at K>0: 5.8e+07
+4 A-B(C) B-C(D)          M=2     F_c 2.197491  bound 2.197225  difference 2.67e-04  largest real part at K=0: -8.5e-04, at K>0: 7.7e-02
+3 A-B(A) A-C(B)          M=2     F_c 2.887671  bound 2.197225  difference 6.90e-01  largest real part at K=0: -4.0e-04, at K>0: 2.4e-02
+3 A-B(A) A-C(C)          M=2     F_c 4.248176  bound 2.197225  difference 2.05e+00  largest real part at K=0: -9.4e+00, at K>0: 1.1e+00
+4 A-B(D) B-C(C)          M=2     F_c 2.197541  bound 2.197225  difference 3.17e-04  largest real part at K=0: -2.7e+00, at K>0: 1.7e-01
+4 A-B(C) B-D(D)          M=2     F_c 2.197491  bound 2.197225  difference 2.67e-04  largest real part at K=0: -3.9e+04, at K>0: 8.1e+05
+4 A-C(D) B-D(C)          M=2     F_c 2.887797  bound 2.197225  difference 6.91e-01  largest real part at K=0: -7.4e+01, at K>0: 5.0e+02
+4 A-C(C) B-D(D)          M=2     F_c 3.332875  bound 2.197225  difference 1.14e+00  largest real part at K=0: -2.7e+03, at K>0: 1.1e+02

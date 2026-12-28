@@ -1,0 +1,5 @@
+classification counts Counter({'fold': 1805, 'onset': 1096, 'first instability oscillatory': 2})
+archived max relative refined fold deviation 0.000908653075226
+archived states 70086 minimum slack vs half-wave curve 0.002100434061379275
+targeted reruns 67 Counter({('agree', 'fold'): 65, ('agree', 'first instability oscillatory'): 2})
+mismatches []

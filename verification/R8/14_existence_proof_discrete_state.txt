@@ -1,0 +1,4 @@
+residual 1.52e-36 |B f| 4.61e-39 q0 1.58e-11 q 1.58e-11 contraction True positive True
+e^Fc 53.987309  required >= 56.025690 violated True Lambda>Fc True
+interior extrema 6
+all checks passed

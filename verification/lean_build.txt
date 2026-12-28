@@ -1,0 +1,20 @@
+Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+compiling TuringDrive/Tanh.lean
+compiling TuringDrive/Response.lean
+compiling TuringDrive/Onset.lean
+compiling TuringDrive/Crossing.lean
+compiling TuringDrive/Routes.lean
+compiling TuringDrive/OneExchanged.lean
+compiling TuringDrive/Diffusion.lean
+compiling TuringDrive/BothExchanged.lean
+compiling TuringDrive/Contrast.lean
+compiling TuringDrive/ContrastBound.lean
+compiling TuringDrive/OrderWidth.lean
+compiling TuringDrive/Endpoint.lean
+compiling TuringDrive/Chemical.lean
+compiling TuringDrive/Textbook.lean
+compiling TuringDrive.lean
+compiling TuringDrive/Wavelength.lean
+compiling TuringDrive/FiniteMode.lean
+compiling TuringDrive.lean with the new modules
+checking Check.lean against all 36 listed declarations

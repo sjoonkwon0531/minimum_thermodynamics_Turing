@@ -1,0 +1,1 @@
+closed form checks 240 exchange and triangle [45, 195] largest witness gap 1.0195478152841275e-06

@@ -1,0 +1,2 @@
+six exact rational-function identities passed
+eight rational examples passed

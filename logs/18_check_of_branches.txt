@@ -1,0 +1,4 @@
+networks: 2903  verdicts: {('agree', 'fold'): 1805, ('agree', 'onset'): 1096, ('agree', 'first instability oscillatory'): 2}
+folds compared: 1805  largest difference of the refined folds to the reference: 9.09e-04
+refinement from 192 to 384 cells changes the fold by more than 0.2%: [(1, 842, np.float64(0.0037)), (1, 844, np.float64(0.00319))]
+not in agreement: []

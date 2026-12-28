@@ -1,0 +1,18 @@
+{'case1': 9531, 'case2': 9273, 'skipped': 1196} at 0.999 of the bound 9410 violations {'l': np.int64(0), 'U': np.int64(0), 'T': np.int64(0), 'phi': np.int64(0), 'Phi': np.int64(0), 'c1': np.int64(0)} min T/scale 3.525839472404482e-06 t28
+9.0 kB 0.0000361 Lambda 0.00000 4112 0.0000
+9.5 kB 0.1044061 Lambda 1.99569 4113 0.0026
+10 kB 0.1039921 Lambda 1.99679 4112 0.0026
+10.3 kB -0.0024170 Lambda 2.16874 4112 0.0025
+10.6 kB 0.1037366 Lambda 1.99775 4112 0.0026
+11 kB 0.1036464 Lambda 1.99821 4112 0.0026
+11.5 kB 0.0000361 Lambda 0.00000 4112 0.0000
+12.46 kB 0.1035313 Lambda 1.99918 4113 0.0026
+12.8 kB 0.1035238 Lambda 1.99931 4112 0.0026
+14 kB 0.1035131 Lambda 1.99958 4112 0.0026
+Schnakenberg, |log| < 8 ['2.19853', '2.19853', '2.19853']
+Schnakenberg, |log| < 10 ['2.19744', '2.19744', '2.19744']
+Schnakenberg, |log| < 13 ['2.19727', '2.19727', '2.19727']
+A-B(A), A-C(C) [(np.float64(4.247885942819256), 1000000, 109), (np.float64(4.248714645341073), 1000000, 150)]
+<run>:14: RuntimeWarning: overflow encountered in exp
+<run>:16: RuntimeWarning: overflow encountered in exp
+<run>:17: RuntimeWarning: divide by zero encountered in divide

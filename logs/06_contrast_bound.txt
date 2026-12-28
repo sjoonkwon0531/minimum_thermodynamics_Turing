@@ -1,0 +1,175 @@
+===== [142] Test the amplitude inequality on the lemma, stored patterns, and new branches
+lemma: max(excess) -6.869419299677937e-06
+stored one-exchange states 1237 min F-Fmin 0.015195982952728393 A range 0.0019766298254163582 2.940760208122441
+branches 1995 states 43635 violations 0 closest 0.002112091669870253 [7.39317485e-01 2.28941771e+00 8.30000000e+02]
+0.05 0.5 12853 min excess 0.003483825196229251
+0.5 1 6767 min excess 0.002112091669870253
+1 2 9140 min excess 0.005387379495432665
+2 4 11536 min excess 0.036280582121316574
+4 8 1752 min excess 0.20288129823074463
+{'2x': (922, ['c', 'x', 'Tc', 'T', 'Fc', 'F', 'k', 'amp', 'M']), '3a': (670, ['c', 'x', 'Tc', 'T', 'Fc', 'F', 'k', 'amp', 'M']), '3b': (1055, ['c', 'x', 'Tc', 'T', 'Fc', 'F', 'k', 'amp', 'M'])}
+
+===== [144] Search for patterns, including non-monotone ones, that violate the amplitude inequality
+starts 30168 patterns 2354 monotone 82 nonmonotone 2272
+monotone violations 0 min excess 0.051400271837293676 y(max x)>y(min x) in 0 A range 0.1380562106260091 5.837297886302723
+nonmonotone violations 1 min excess -0.037061333332531365 y(max x)>y(min x) in 64 A range 0.008419017640300976 6.219048119775109
+
+===== [146] Recover the violating pattern and refine its grid
+30168 15
+excess -0.037061333332531365 A 3.9891168943567807 F 3.988749007846859 p [1.700000e-04 2.274000e-02 3.058000e-02 2.388000e-02 4.956270e+00
+ 5.895850e+00 9.612300e-01 2.249700e-01 1.296523e+01 2.401500e-01
+ 3.000000e+00] kAoverDA/kBoverDB 172.92422065818414
+[ 0.433  0.432  0.432  0.432  0.431  0.43   0.429  0.428  0.427  0.426
+  0.424  0.423  0.421  0.419  0.417  0.414  0.412  0.409  0.406  0.404
+  0.406  0.515  2.921 18.965 18.829 18.687 18.565 18.463 18.352  3.044
+  1.525 18.114  1.319  0.416  0.374  0.37   0.369  0.367  0.365  0.363
+  0.36   0.358  0.355  0.353  0.351  0.383  1.138 16.168 16.031 15.866
+ 15.717 15.583 15.465 15.361 15.272 15.199 15.14  15.095 15.066 15.051]
+[5.365 5.363 5.359 5.354 5.347 5.337 5.326 5.313 5.299 5.282 5.263 5.243
+ 5.221 5.196 5.17  5.142 5.113 5.081 5.047 5.011 4.974 4.933 4.874 4.712
+ 4.675 4.644 4.616 4.594 4.576 4.675 4.671 4.531 4.643 4.636 4.62  4.602
+ 4.581 4.559 4.534 4.508 4.479 4.448 4.415 4.38  4.342 4.303 4.255 4.101
+ 4.062 4.026 3.995 3.966 3.941 3.92  3.901 3.885 3.873 3.864 3.858 3.855]
+90 none
+excess 0.007522336311529765 A 0.6417179299958612 F 1.4950477350038367 p [1.60000e-04 1.67200e-01 3.23000e-03 9.79000e-03 6.74540e-01 4.88320e-01
+ 7.91750e-01 7.42901e+00 1.88230e+00 4.22080e-01 3.00000e+00] kAoverDA/kBoverDB 338.7521779550441
+[0.434 0.434 0.434 0.434 0.434 0.434 0.434 0.434 0.434 0.434 0.434 0.434
+ 0.434 0.434 0.434 0.434 0.434 0.434 0.434 0.433 0.433 0.433 0.433 0.433
+ 0.433 0.433 0.433 0.433 0.433 0.433 0.433 0.433 0.433 0.433 0.433 0.433
+ 0.433 0.433 0.433 0.434 0.436 0.439 0.445 0.456 0.476 0.511 0.564 0.631
+ 0.7   0.753 0.786 0.804 0.813 0.818 0.82  0.821 0.821 0.822 0.822 0.822]
+[0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541
+ 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541
+ 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541
+ 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541
+ 0.541 0.54  0.54  0.54  0.54  0.54  0.54  0.54  0.54  0.54  0.54  0.54 ]
+90 A 0.641736152708964 excess 0.007516682031210031
+135 A 0.6417497839329362 excess 0.007512452334530684
+200 A 0.641753546328989 excess 0.0075112848681557765
+300 none
+excess 0.009360785810023753 A 0.6357670628293186 F 1.4950477350038367 p [1.60000e-04 1.67200e-01 3.23000e-03 9.79000e-03 6.74540e-01 4.88320e-01
+ 7.91750e-01 7.42901e+00 1.88230e+00 4.22080e-01 3.00000e+00] kAoverDA/kBoverDB 338.7521779550441
+[0.432 0.432 0.432 0.432 0.432 0.432 0.432 0.432 0.432 0.432 0.432 0.432
+ 0.432 0.432 0.433 0.433 0.435 0.438 0.443 0.453 0.471 0.502 0.552 0.617
+ 0.687 0.744 0.781 0.801 0.811 0.816 0.816 0.811 0.801 0.781 0.744 0.687
+ 0.617 0.552 0.502 0.471 0.453 0.443 0.438 0.435 0.433 0.433 0.432 0.432
+ 0.432 0.432 0.432 0.432 0.432 0.432 0.432 0.432 0.432 0.432 0.432 0.432]
+[0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541
+ 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541
+ 0.541 0.54  0.54  0.54  0.54  0.54  0.54  0.54  0.54  0.54  0.54  0.541
+ 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541
+ 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541 0.541]
+90 none
+
+===== [148] Resolved multi-peak test and amplitude figure
+front-curve excess at A=.3,.74,1.5,3,6: [0.0, 0.001, 0.0134, 0.1065, 0.3134] states below front curve 0 of 42591
+layout check: 7.01 in wide (target 7.0 in); found {'cut': [0, 1]}
+saved in (work folder)/.cache: whole.png crop_0.png crop_1.png
+one half-wave resolved 93 violations 0 min excess 0.01644277147208717 y order reversed 0
+one half-wave unresolved 0 violations  min excess  y order reversed 0
+multi-peak resolved 1528 violations 0 min excess 0.00752740001380392 y order reversed 0
+multi-peak unresolved 279 violations 0 min excess 0.11264605404423822 y order reversed 1
+starts 23886
+
+===== [152] Verify the referee's front relation and recompute the loop affinity for 922 branches
+0.74 2.2875 2.2876 2.2884 x2/geo mean 1.0273002449504685
+1.5 2.556 2.5582 2.5693 x2/geo mean 1.1115845903186963
+2 2.8152 2.8213 2.8499 x2/geo mean 1.1982513124301968
+3 3.4826 3.5028 3.5891 x2/geo mean 1.4532100655913236
+5 5.1702 5.2273 5.4321 x2/geo mean 2.4316815525284574
+roots [1.00000016 3.26599262 7.38904604] ln ratio 1.9999984776509971
+0.4 1 res 1.0496299750168343 nodes 28125 Lambda 1.996850435413037 Fc 2.8214373637520103 thm4 2.813401319587522 Eq41 2.84794975159932 monotone True max step 0.0012496235293238955 y range 0.9475606328354599 1.1059749245417436
+0.5 1 res 0.495668555229521 nodes 28361 Lambda 1.999329663868598 Fc 2.8214373637520103 thm4 2.814826392267106 Eq41 2.8495090195943247 monotone True max step 0.001476020773026998 y range 0.947594774884426 1.1057352870723396
+0.6 1 res 0.4242813604246176 nodes 28348 Lambda 1.9997258219003617 Fc 2.8214373637520103 thm4 2.8150542267754717 Eq41 2.849758322665119 monotone True max step 0.001519404037989891 y range 0.9475951262414422 1.105732789502124
+## 106 
+import multiprocessing as mp, itertools, warnings
+warnings.filterwarnings('ignore'); np.seterr(all='ignore'); os.environ['OPENBLAS_NUM_THREADS']='1'
+BD=2*np.log(3)
+def Fext(N,E,c):
+    n=N+1; lw=np.full((n,n),-np.inf)
+    for (s,t,_),ce in zip(E,c): lw[s,t]=max(lw[s,t],ce); lw[t,s]=max(lw[t,s],-ce)
+    def best(i,l):
+        o=[x for x in range(n) if x not in(i,l)]
+        return max(sum(lw[p[k],p[k+1]] for k in range(len(p)-1)) for r in range(len(o)+1) for q in itertools.permutations(o,r) for p in [(i,)+q+(l,)])
+    return max(best(i,l)+best(l,i) for i in range(n) for l in range(i+1,n))
+class Net:
+    # rate_e = w_e prod a^m (e^{c T/2} a_s - e^{-c T/2} a_t); reservoir activity 1; T is the drive in kT
+    def __init__(q,N,E,w,c,D,n=32):
+        q.N,q.E,q.w,q.c,q.D,q.n=N,E,w,np.array(c,float),D,n; q.L=model(n); q.k2=4*n*n*np.sin(np.pi/2/n)**2
+        q.I=np.arange(n)
+    def R(q,a,T,jac=True):    # a: (N,pts)
+        N=q.N; P=a.shape[1]; R=np.zeros((N,P)); J=np.zeros((N,N,P)); RT=np.zeros((N,P)); one=np.ones(P)
+        for (s,t,m),w,c in zip(q.E,q.w,q.c):
+            g=w*one
+            for k,v in m.items(): g=g*a[k-1]**v
+            f,b=np.exp(c*T/2),np.exp(-c*T/2); As=a[s-1] if s else one; At=a[t-1] if t else one
+            j=g*(f*As-b*At); jT=g*c/2*(f*As+b*At); d=np.zeros((N,P))
+            if s: d[s-1]+=g*f
+            if t: d[t-1]-=g*b
+            for k,v in m.items(): d[k-1]+=v*j/a[k-1]
+            for x,sg in ((s,-1),(t,1)):
+                if x: R[x-1]+=sg*j; RT[x-1]+=sg*jT; J[x-1]+=sg*d
+        return R,J,RT
+    def sys(q,u,T):
+        a=u.reshape(q.N,q.n); R,J,RT=q.R(a,T); n=q.n; M=np.zeros((q.N*n,q.N*n)); G=np.zeros_like(R)
+        for i in range(q.N):
+            G[i]=R[i]+q.D[i]*(q.L@a[i])
+            for k in range(q.N): M[i*n+q.I,k*n+q.I]=J[i,k]
+            M[i*n:(i+1)*n,i*n:(i+1)*n]+=q.D[i]*q.L
+        return G.ravel(),M,RT.ravel()
+    def uni(q,T,a):
+        for _ in range(30):
+            R,J,_x=q.R(a[:,None],T); d=np.linalg.solve(J[:,:,0]*a[None],-R[:,0]); d=np.clip(d,-1,1); a=a*np.exp(d)
+            if abs(d).max()<1e-12: return a
+        return None
+    def onset(q,Tmax,nT=160):
+        a=np.ones(q.N); prev=None
+        S=lambda a,T:np.linalg.det(-(q.R(a[:,None],T)[1][:,:,0]*a[None]-np.diag(q.D*q.k2*a))/ (np.abs(q.R(a[:,None],T)[1][:,:,0]*a[None]).max()))
+        for T in np.linspace(0,Tmax,nT):
+            b=q.uni(T,a)
+            if b is None: return None
+            s=S(b,T)
+            if prev is not None and s<=0:
+                lo,hi=prev; 
+                for _ in range(45):
+                    m=(lo+hi)/2; bm=q.uni(m,a)
+                    if bm is None: return None
+                    if S(bm,m)>0: lo=m
+                    else: hi=m
+                return hi,q.uni(hi,a)
+            prev=(T,T+Tmax/(nT-1)); a=b
+        return None
+    def branch(q,Tmax,steps=160):
+        o=q.onset(Tmax)
+        if o is None: return None
+        Tc,a=o; n=q.n; u=np.repeat(a,n); sc=np.repeat(a,n)*np.sqrt(n*q.N); G,M,_=q.sys(u,Tc)
+        v=np.linalg.svd(M*np.repeat(a,n)[None])[2][-1]*np.repeat(a,n); z=np.r_[u,Tc]; W=np.r_[1/sc**2,1.]; t=np.r_[v,0]; t/=np.sqrt((W*t*t).sum())
+        ds=.02; best=(Tc,0.,z); Mx=0
+        for k in range(steps):
+            z1=z+ds*t; ok=False
+            for it in range(8):
+                if z1[:-1].min()<=0: break
+                G,M,GT=q.sys(z1[:-1],z1[-1]); B=np.block([[M,GT[:,None]],[(W*t)[None]]]); rhs=-np.r_[G,(W*t*(z1-z)).sum()-ds]
+                try: dz=np.linalg.solve(B,rhs)
+        
+{'c': [0, -0.5718273784886359, 0, 1], 'x': array([ 0.77938255, -1.31776282,  6.77483138,  6.80456995, -2.08291616,
+        7.25206979]), 'Tc': np.float64(2.2071140057569902), 'T': np.float64(2.2071140057569902), 'Fc': np.float64(2.2071140057569902), 'F': np.float64(2.2071140057569902), 'k': np.float64(1.0), 'amp': 0.0, 'M': np.float64(2.1966681457365502)}
+<run>:7: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+
+===== [154] Converge the front solution, get loop affinities, stricter resolution, redraw figure 3
+check edges {4} min Fc 2.2069440325567236 min Fext 2.2069440325567236 n Fc<Fext 0 T=F for F_ext formula 0.0
+step < 0.1 multi 537 min excess 0.00752740001380392 half 86
+step < 0.15 multi 799 min excess 0.00752740001380392 half 93
+step < 0.2 multi 1056 min excess 0.00752740001380392 half 93
+step < 0.3 multi 1360 min excess 0.00752740001380392 half 93
+all multi 1807
+6000 it 40 last step 4.4000046844074195e-14 res 4.722146381245937e-12 Lambda 2.2204460492503128e-16 Fc 2.8214373637520103 thm4  front formula  Eq41 2.1972245773362196 mono True step 2.2201749987071917e-16
+12000 it 40 last step 4.399753441466299e-14 res 1.869198500035953e-11 Lambda 2.2204460492503128e-16 Fc 2.8214373637520103 thm4  front formula  Eq41 2.1972245773362196 mono True step 2.2201749987071917e-16
+layout check: 7.01 in wide (target 7.0 in); found {'cut': [0, 1], 'on_data': [('legend of axes 1', 'Patterns, $\\mathit{A}$ exchanged')]}
+saved in (work folder)/.cache: whole.png crop_0.png crop_1.png
+<run>:7: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+

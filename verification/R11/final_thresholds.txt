@@ -1,0 +1,20 @@
+1/10 2 30 4
+no transport
+1/10 2 30 6
+yes rational parallel witness
+1/5 2 20 12
+yes two-variable triangle
+3/10 2 10 34
+yes two-variable triangle
+41/100 2 6 5000
+yes two-variable triangle
+1/2 4 1 8
+yes exchange construction
+1/2 4 1 7
+no transport
+1 5 2 10
+yes exchange construction
+1/10 2 30 5
+yes rational parallel witness
+1/10 2 30 49/10
+unknown timeout

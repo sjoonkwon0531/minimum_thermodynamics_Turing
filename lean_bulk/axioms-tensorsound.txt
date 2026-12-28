@@ -1,0 +1,3 @@
+'Tensor.certificate' depends on axioms: [propext, Quot.sound]
+'Tensor.checkedControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tensor.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]

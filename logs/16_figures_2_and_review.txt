@@ -1,0 +1,2 @@
+panels b: branches 1995 906 onset above 9: 22 | c: monotonic states with contrast above 0.02: 25160 of these above 7: 1302 | a: onset 2.5907 fold 2.3815 (96 cells) 2.3816 (192 cells)
+[]

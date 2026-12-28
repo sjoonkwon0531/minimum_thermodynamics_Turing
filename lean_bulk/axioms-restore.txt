@@ -1,0 +1,2 @@
+'Restore.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restore.exactOrder' depends on axioms: [propext, Classical.choice, Quot.sound]

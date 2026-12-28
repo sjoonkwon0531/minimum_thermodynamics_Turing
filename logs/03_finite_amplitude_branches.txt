@@ -1,0 +1,32 @@
+===== [104] Reversible Brusselator: continuation of the pattern branch and its fold, compared with the bound 2 ln 3
+branches 1995 subcritical 1196 bound 2.1972245773362196 min linear 2.205715111997115 min along branch 2.205715111997115 below bound 0
+A_c 2.2057 A_min 2.2057 ln p [-8.44  0.82 -7.43 -0.58] amp at end 2.30
+A_c 2.2058 A_min 2.2058 ln p [-7.88  2.08 -8.88 -0.54] amp at end 2.20
+A_c 2.2164 A_min 2.2155 ln p [-8.64  0.81 -6.52 -0.63] amp at end 2.37
+A_c 2.2181 A_min 2.2181 ln p [-8.84  0.9  -5.02 -0.58] amp at end 2.26
+A_c 2.2187 A_min 2.2187 ln p [-7.02  1.23 -8.75 -0.53] amp at end 2.16
+A_c 2.2207 A_min 2.2207 ln p [-7.76  2.03 -8.89 -0.64] amp at end 2.38
+largest gap: A_c 7.8461 A_min 5.9126 [-6.21  3.61 -0.2  -2.5 ]
+<run>:8: RuntimeWarning: overflow encountered in exp
+<run>:11: RuntimeWarning: overflow encountered in exp
+<run>:15: RuntimeWarning: overflow encountered in exp
+<run>:46: RuntimeWarning: overflow encountered in multiply
+
+===== [108] Same search with the solver in a module so both cores can be used
+2 species, X and Y both exchanged            branches 922 subcritical 363 bound 2.1972 min Fext at onset 2.2069 min on branch 2.2069 (T 2.2069, amp 0.00, onset 2.2069) below bound 0 t113
+3 species, A-B, B-C by C, both fuelled       branches 670 subcritical 475 bound 2.1972 min Fext at onset 6.6252 min on branch 6.6252 (T 2.2084, amp 0.00, onset 6.6252) below bound 0 t284
+3 species, only A-B fuelled no branch
+3 species, only B-C fuelled no branch
+3 species, A-B by C^2, B-C by C, both        branches 1055 subcritical 446 bound 1.3863 min Fext at onset 3.3800 min on branch 3.3800 (T 1.1267, amp 0.00, onset 3.3800) below bound 0 t705
+
+===== [110] Large-amplitude Newton search below and above the bound, plus summary of subcritical branches
+2x branches with fold >1% below onset 163 min T on them 2.0013 min T overall 1.9612 min onset T 1.9741 largest drop 29.2%
+3a branches with fold >1% below onset 339 min T on them 2.3151 min T overall 2.2084 min onset T 2.2084 largest drop 32.5%
+3b branches with fold >1% below onset 256 min T on them 1.1687 min T overall 1.1267 min onset T 1.1267 largest drop 34.4%
+one exchange   drive 2.15: networks 300, converged starts 1798/2400, networks with a nonuniform stationary state 0  t6
+one exchange   drive 4.0: networks 300, converged starts 1324/2400, networks with a nonuniform stationary state 120  t13
+two exchanges  drive 2.15: networks 300, converged starts 1785/2400, networks with a nonuniform stationary state 0  t18
+two exchanges  drive 4.0: networks 300, converged starts 1315/2400, networks with a nonuniform stationary state 141  t28
+3 species      drive 2.15: networks 300, converged starts 1330/2400, networks with a nonuniform stationary state 0  t44
+3 species      drive 4.0: networks 300, converged starts 768/2400, networks with a nonuniform stationary state 7  t62
+

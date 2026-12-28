@@ -1,0 +1,6 @@
+'Interior.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interior.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

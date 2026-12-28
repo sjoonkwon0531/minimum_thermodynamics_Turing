@@ -1,0 +1,3 @@
+branches: 2901  solved: 2901  failed: []
+change of the drive and type of the lowest point: {('lower', 'fold'): 1805, ('higher', 'onset'): 1096}
+smallest absolute change of the drive: 2.41e-12  largest difference of the onset to script 15: 2.28e-11
