@@ -1,6 +1,6 @@
 # Code and data for "Minimum Thermodynamic Drive for Turing Patterns"
 
-The scripts were extracted from the calculation record. Each block `# %% [n]` is one recorded cell, and the blocks of one script must be run in order in one Python session. The files in `logs` hold the printed output of the same cells. The programs were written and run with an AI tool (Claude, Anthropic).
+The scripts were extracted from the calculation record. Each block `# %% [n]` is one recorded cell, and the blocks of one script must be run in order in one Python session. The files in `logs` hold the printed output of the same cells. The programs were written and run with an AI tool (chatGPT 6.0 by openAI).
 
 Requirements: Python 3, NumPy, SciPy, Matplotlib, mpmath, SymPy.
 
