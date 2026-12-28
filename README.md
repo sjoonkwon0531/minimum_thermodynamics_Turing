@@ -74,7 +74,7 @@ The earlier additional run reproduced the 16 optimized parameter records byte fo
 
 The original README is retained as Historical_notes.md to document the older exploratory scripts and file formats. Scripts 05 and 16 draw earlier versions of the figures. Scripts 26 and 37 draw the Letter figures. The old time-limited path-force survey was superseded by the reaction-loop survey in Table S3. Scripts 02, 02b, 03, 04 and their associated data remain for provenance. Script 22 also reads recorded Python cells from script 02. Run only trusted code, and open legacy pickle files only from a trusted archive. No pickle file is needed for the commands above.
 
-The original computational work used Claude (Anthropic). The revision used ChatGPT (OpenAI, GPT-6) for analysis, additional code, Lean, verification and figure preparation. See the manuscript disclosure and Sec. S12.
+The computational works were assisted by ChatGPT (OpenAI, GPT-6) in analysis, code generation, Lean, verification and figure preparation (matplotlib). See the manuscript disclosure and Sec. S12.
 
 ## General cap and order, identifiability and independent checks (R11)
 
